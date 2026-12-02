@@ -1,6 +1,6 @@
 # PiP Viewer
 
-Minimalistic, always-on-top Picture-in-Picture (PiP) video viewer built with **Tauri v2**, **Svelte 5**, **TypeScript**, and **Bun**. Designed to quickly embed and float YouTube or custom video streams over all your windows without extra clutter.
+Minimalistic, always-on-top Picture-in-Picture (PiP) video viewer built with **Tauri v2**, **Svelte 5**, **TypeScript**, and **Bun**.
 
 ## Tech Stack
 
