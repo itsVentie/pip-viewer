@@ -1,6 +1,6 @@
 # PiP Viewer
 
-Minimalistic, always-on-top Picture-in-Picture (PiP) video viewer built with **Tauri v2**, **Svelte 5**, **TypeScript**, and **Bun**.
+Minimalistic, always-on-top Picture-in-Picture (PiP) video viewer built with **Tauri**, **Svelte** and **TypeScript**
 
 ## Tech Stack
 
